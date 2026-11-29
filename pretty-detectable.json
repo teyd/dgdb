@@ -9198,19 +9198,6 @@
     ]
   },
   {
-    "id": "1251038428578189345",
-    "name": "Banana & Cucumber",
-    "icon_hash": "48c784634bf64574fe9561549f3e7196",
-    "cover_hash": "07887b6b9b1f05e4a73e12484bb679dc",
-    "executables": [
-      {
-        "name": "cucumber/banana and cucumber.exe",
-        "os": "win32",
-        "is_launcher": false
-      }
-    ]
-  },
-  {
     "id": "1124360303770095757",
     "name": "Banana Drama",
     "icon_hash": "0b7958c5b1c9707cceec91af2ca07c7a",
@@ -24129,7 +24116,7 @@
   },
   {
     "id": "363412799117852672",
-    "name": "Crossout",
+    "name": "Crossout Remastered",
     "icon_hash": "5c51637bd8431f6216a3b97955361944",
     "cover_hash": "61fb67f4e5364ae13a807a95bca63f44",
     "executables": [
@@ -24834,6 +24821,19 @@
     "executables": [
       {
         "name": "cuckold simulator life as a beta male/cuckoldsimulator.exe",
+        "os": "win32",
+        "is_launcher": false
+      }
+    ]
+  },
+  {
+    "id": "1251038428578189345",
+    "name": "Cucumber",
+    "icon_hash": "48c784634bf64574fe9561549f3e7196",
+    "cover_hash": "07887b6b9b1f05e4a73e12484bb679dc",
+    "executables": [
+      {
+        "name": "cucumber/banana and cucumber.exe",
         "os": "win32",
         "is_launcher": false
       }
@@ -99900,7 +99900,7 @@
   },
   {
     "id": "1124352848000466964",
-    "name": "Serious Sam Fusion 2017",
+    "name": "Serious Sam Fusion",
     "icon_hash": "58c9c1076784dfe0390fd7cc0c920b43",
     "cover_hash": "42b16a6ab9dd0525a0a43afed0f0c857",
     "executables": [
