@@ -85981,6 +85981,19 @@
     ]
   },
   {
+    "id": "1555078804370890823",
+    "name": "Petit Planet",
+    "icon_hash": null,
+    "cover_hash": null,
+    "executables": [
+      {
+        "name": "petitplanet.exe",
+        "os": "win32",
+        "is_launcher": false
+      }
+    ]
+  },
+  {
     "id": "1124356956967161888",
     "name": "Pets Hotel",
     "icon_hash": "621ca8a60794b9bcaafafda84c2a46bc",
