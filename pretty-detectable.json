@@ -37580,6 +37580,11 @@
     "cover_hash": "394ff30c9e13c8d1ac007920276c8ed4",
     "executables": [
       {
+        "name": "eve online.app",
+        "os": "darwin",
+        "is_launcher": false
+      },
+      {
         "name": "evelauncher.exe",
         "os": "win32",
         "is_launcher": true
@@ -72405,8 +72410,8 @@
   {
     "id": "1476776168656080896",
     "name": "Might & Magic Fates TCG",
-    "icon_hash": "3aae9ca6ce4a8b1386e3f493a3556420",
-    "cover_hash": null,
+    "icon_hash": "89d4d06d7a4f8364dbee57ec4415f9c4",
+    "cover_hash": "a829d8a19b78f4d581b5d29defe204cc",
     "executables": [
       {
         "name": "fates/fates.exe",
@@ -105226,7 +105231,7 @@
     "id": "1435629813456175254",
     "name": "Sonic Rumble Party",
     "icon_hash": "511428a32c1b222e1af95d5351947064",
-    "cover_hash": "4eb13994653ad8615e6e5e3189cdf181",
+    "cover_hash": "f2955ffb3ee738f51e2e19ff15b7b46f",
     "executables": [
       {
         "name": "sonicrumble/sonicrumble.exe",
