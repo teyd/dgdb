@@ -85988,8 +85988,8 @@
   {
     "id": "1555078804370890823",
     "name": "Petit Planet",
-    "icon_hash": null,
-    "cover_hash": null,
+    "icon_hash": "3576200fd1fef39953266829e23a9010",
+    "cover_hash": "d17dbca653ef134e3554c699da7f7a5e",
     "executables": [
       {
         "name": "petitplanet.exe",
