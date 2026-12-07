@@ -18429,19 +18429,6 @@
     ]
   },
   {
-    "id": "1387900409267355860",
-    "name": "Cats Hidden in Bali",
-    "icon_hash": "c0aafb50563b8d42c69e432c3d54076d",
-    "cover_hash": "5c121a33ce8175af6045e0f6b8599a7c",
-    "executables": [
-      {
-        "name": "cats hidden in bali/cats hidden in bali.exe",
-        "os": "win32",
-        "is_launcher": false
-      }
-    ]
-  },
-  {
     "id": "1264582696005537802",
     "name": "Cats Hidden in Italy",
     "icon_hash": "c0aafb50563b8d42c69e432c3d54076d",
@@ -126576,6 +126563,19 @@
     "executables": [
       {
         "name": "windows/travellersrest.exe",
+        "os": "win32",
+        "is_launcher": false
+      }
+    ]
+  },
+  {
+    "id": "1387900409267355860",
+    "name": "Travellin Cats in Bali",
+    "icon_hash": "c0aafb50563b8d42c69e432c3d54076d",
+    "cover_hash": "5c121a33ce8175af6045e0f6b8599a7c",
+    "executables": [
+      {
+        "name": "cats hidden in bali/cats hidden in bali.exe",
         "os": "win32",
         "is_launcher": false
       }
