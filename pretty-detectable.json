@@ -53523,7 +53523,7 @@
     "cover_hash": null,
     "executables": [
       {
-        "name": "hex.exe",
+        "name": "hex shards of fate/hex.exe",
         "os": "win32",
         "is_launcher": false
       }
@@ -134590,7 +134590,7 @@
   },
   {
     "id": "425751000477990922",
-    "name": "Who's Your Daddy",
+    "name": "Who's Your Daddy?!",
     "icon_hash": "40881b132fbecc5861f4f92b25198558",
     "cover_hash": "ddfad4be022ea4dbd3b698fe8d7502cd",
     "executables": [
