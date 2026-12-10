@@ -38101,6 +38101,24 @@
     ]
   },
   {
+    "id": "1579636392680751104",
+    "name": "EXODUS",
+    "icon_hash": "07a7079b0c42999d6ea34ede9dea6a4f",
+    "cover_hash": null,
+    "executables": [
+      {
+        "name": "exodus-win64-shipping.exe",
+        "os": "win32",
+        "is_launcher": false
+      },
+      {
+        "name": "exodus.exe",
+        "os": "win32",
+        "is_launcher": false
+      }
+    ]
+  },
+  {
     "id": "1124359930254733363",
     "name": "Exoprimal",
     "icon_hash": "8b5ceff9fcf0fab70ec6b5b6ae547b8b",
@@ -102435,6 +102453,29 @@
     ]
   },
   {
+    "id": "1462282969900122143",
+    "name": "Silver Palace",
+    "icon_hash": "9ab4071ea43cedada894103a03c91c41",
+    "cover_hash": "b00ef3ac4c4aa67c66da59958bb3c9bb",
+    "executables": [
+      {
+        "name": "silver palace.exe",
+        "os": "win32",
+        "is_launcher": false
+      },
+      {
+        "name": "silverpalace.exe",
+        "os": "win32",
+        "is_launcher": false
+      },
+      {
+        "name": "silverpalaceclient-win64-shipping.exe",
+        "os": "win32",
+        "is_launcher": false
+      }
+    ]
+  },
+  {
     "id": "1174574629352902746",
     "name": "Sim Companies",
     "icon_hash": "98035e3844afbaaab02a4919df2059df",
@@ -132350,7 +132391,7 @@
   {
     "id": "1402418586244612216",
     "name": "Warframe",
-    "icon_hash": "c78e17a5f91ac21d0c807b0c5f7d00a7",
+    "icon_hash": "ec8b67da7dc043bc20ab5de1653a306a",
     "cover_hash": "704a2cae1416f13a9f18520f7c3726ae",
     "executables": [
       {
