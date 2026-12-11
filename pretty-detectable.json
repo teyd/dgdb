@@ -63524,7 +63524,7 @@
   },
   {
     "id": "1124353778112548887",
-    "name": "Kyle is Famous",
+    "name": "Kyle Is Famous",
     "icon_hash": "06346ef4755ac19b8daaf291b0f8d2e1",
     "cover_hash": "5d6dc37de1a0f4620dc60ed2d1fd0da3",
     "executables": [
@@ -69887,7 +69887,7 @@
     "id": "1314395942253756416",
     "name": "Marvel Rivals",
     "icon_hash": "2dd7882b887306ab5afad03452869ad8",
-    "cover_hash": "bec569aa5bf6dd1335f57421dcf2b078",
+    "cover_hash": "7abe3b61344ccd26f706b40fa87a1526",
     "executables": [
       {
         "name": "marvelrivals/marvelrivals_launcher.exe",
@@ -125962,19 +125962,6 @@
     "executables": [
       {
         "name": "trackmania/trackmania.exe",
-        "os": "win32",
-        "is_launcher": false
-      }
-    ]
-  },
-  {
-    "id": "457300140470960128",
-    "name": "Trackmania",
-    "icon_hash": "244c7badff86e737dfdca8e9b9e84992",
-    "cover_hash": "eddedc33ef9c44ae3f0aca70c7a72778",
-    "executables": [
-      {
-        "name": "maniaplanet.exe",
         "os": "win32",
         "is_launcher": false
       }
