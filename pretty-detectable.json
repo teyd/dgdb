@@ -38104,7 +38104,7 @@
     "id": "1579636392680751104",
     "name": "EXODUS",
     "icon_hash": "07a7079b0c42999d6ea34ede9dea6a4f",
-    "cover_hash": null,
+    "cover_hash": "6bc5938f7953cf22a0c8e9678ffc44ce",
     "executables": [
       {
         "name": "exodus-win64-shipping.exe",
