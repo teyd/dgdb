@@ -79438,7 +79438,7 @@
     "id": "1427370428636069908",
     "name": "Nin Online",
     "icon_hash": "1ec42192f8db5e9cee677e8f036b8800",
-    "cover_hash": "51572bfbacf1deb984d80d34692bcad8",
+    "cover_hash": "bb02e4b225049d1be8ea941fce98dc53",
     "executables": [
       {
         "name": "nin online/ninonline.exe",
@@ -115015,6 +115015,24 @@
     "executables": [
       {
         "name": "teamfight manager/teamfight manager.exe",
+        "os": "win32",
+        "is_launcher": false
+      }
+    ]
+  },
+  {
+    "id": "1549082450502623313",
+    "name": "Teamfight Tactics",
+    "icon_hash": "d3565d3ac6d570e99928b1a3f1c02d04",
+    "cover_hash": "1e0350be825cdaad980442fe4437fe6f",
+    "executables": [
+      {
+        "name": "tftclient-win64-shipping.exe",
+        "os": "win32",
+        "is_launcher": false
+      },
+      {
+        "name": "tftclient.exe",
         "os": "win32",
         "is_launcher": false
       }
