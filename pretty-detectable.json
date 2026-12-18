@@ -48203,19 +48203,6 @@
     ]
   },
   {
-    "id": "1308129706670817330",
-    "name": "Gran Saga",
-    "icon_hash": "897d77a2710b040015a78f120f2bbf87",
-    "cover_hash": "dde51da819e2e4414ca713949918c482",
-    "executables": [
-      {
-        "name": "win64/gameguard.des",
-        "os": "win32",
-        "is_launcher": false
-      }
-    ]
-  },
-  {
     "id": "496771607386259456",
     "name": "GRANADO ESPADA",
     "icon_hash": "48a577d9a328dc020a23e2ad0ddc0a3d",
@@ -64677,6 +64664,24 @@
     "executables": [
       {
         "name": "legendofmortal/mortal.exe",
+        "os": "win32",
+        "is_launcher": false
+      }
+    ]
+  },
+  {
+    "id": "1442721922025783438",
+    "name": "Legend of YMIR",
+    "icon_hash": "79a22e4596506ff03bb013895eca82b3",
+    "cover_hash": "b3f1280cbf335db01ca5f39b2c473fed",
+    "executables": [
+      {
+        "name": "ymirgl-win64-shipping.exe",
+        "os": "win32",
+        "is_launcher": false
+      },
+      {
+        "name": "ymirsteam-win64-shipping.exe",
         "os": "win32",
         "is_launcher": false
       }
@@ -109872,6 +109877,24 @@
     ]
   },
   {
+    "id": "1515195453799665706",
+    "name": "Stranger Than Heaven",
+    "icon_hash": "84c503c60c1168f9db8db292385361b6",
+    "cover_hash": "585cce2c8fab1e505f82f77872f41605",
+    "executables": [
+      {
+        "name": "stranger than heaven.exe",
+        "os": "win32",
+        "is_launcher": false
+      },
+      {
+        "name": "strangerthanheaven.exe",
+        "os": "win32",
+        "is_launcher": false
+      }
+    ]
+  },
+  {
     "id": "1124356825689620641",
     "name": "StrangerZ",
     "icon_hash": "49f43251c2104dfa14534ab39863a9b3",
@@ -115023,7 +115046,7 @@
   {
     "id": "1549082450502623313",
     "name": "Teamfight Tactics",
-    "icon_hash": "d3565d3ac6d570e99928b1a3f1c02d04",
+    "icon_hash": "da1e6670ec826300ad3dc50157a6ba16",
     "cover_hash": "1e0350be825cdaad980442fe4437fe6f",
     "executables": [
       {
